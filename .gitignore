@@ -1,0 +1,26 @@
+# dependencies
+/node_modules
+
+# build output
+/build
+.svelte-kit
+.vercel
+.netlify
+
+# production build output
+/dist
+
+# local environment variables
+.env
+.env.*.local
+
+# logs
+*.log
+
+# editor settings
+.vscode/
+.idea/
+
+# operating system files
+.DS_Store
+Thumbs.db
