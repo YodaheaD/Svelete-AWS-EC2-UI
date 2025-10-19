@@ -6,6 +6,7 @@
 .svelte-kit
 .vercel
 .netlify
+notes.txt
 
 # production build output
 /dist
